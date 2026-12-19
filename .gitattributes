@@ -1,0 +1,5 @@
+*.cs -text
+*.cs.meta -text
+*.zip binary
+*.md text eol=lf
+*.sha256 text eol=lf
